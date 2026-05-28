@@ -7,15 +7,20 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
+
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Deeptunix | Digital Product Systems",
+  title: "Deeptunix | Think-Tune-Transform",
   description:
     "Premium Next.js, Node.js, and cloud systems for modern digital businesses.",
+    icons: {
+    icon: "/favicon.png",
+    apple: "/apple-touch-icon.png",
+  },
 };
 
 export default function RootLayout({
