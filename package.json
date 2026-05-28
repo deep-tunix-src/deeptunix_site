@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:watch": "nodemon",
     "start": "next start",
     "lint": "eslint"
   },
@@ -20,7 +21,24 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.6",
+    "nodemon": "^3.1.14",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "nodemonConfig": {
+    "watch": [
+      "src",
+      "public",
+      "next.config.ts",
+      "postcss.config.mjs",
+      "eslint.config.mjs",
+      "tsconfig.json"
+    ],
+    "ext": "ts,tsx,js,jsx,mjs,css,json,png,jpg,jpeg,webp,svg",
+    "ignore": [
+      ".next",
+      "node_modules"
+    ],
+    "exec": "npm run build"
   }
 }
