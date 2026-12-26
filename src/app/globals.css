@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @custom-variant short (@media (max-height: 500px));
+@custom-variant compact (@media (max-height: 720px) and (orientation: portrait));
 
 @theme inline {
   --font-sans: var(--font-geist-sans);

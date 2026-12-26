@@ -3,6 +3,9 @@
 "Coming soon" page for Deeptunix. Next.js 16, React 19, Tailwind CSS v4,
 exported as a static site and served by Cloudflare Workers static assets.
 
+The 3D robot arm is drawn with three.js: `src/components/robot/parts.ts` is the
+model, `scene.ts` the motion and `steps.ts` the five stages and their timing.
+
 ## Develop
 
 ```bash
