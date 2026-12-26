@@ -1,26 +1,31 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant short (@media (max-height: 500px));
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #e5e7ea;
+  color: #001233;
+}
+
+/* The needle swings along the scale once, then settles on the centre mark. */
+@keyframes tune {
+  0% { transform: translateX(-38vw); }
+  45% { transform: translateX(9vw); }
+  70% { transform: translateX(-3vw); }
+  88% { transform: translateX(0.8vw); }
+  100% { transform: translateX(0); }
+}
+
+.needle {
+  animation: tune 2.6s cubic-bezier(0.45, 0, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .needle {
+    animation: none;
+  }
 }

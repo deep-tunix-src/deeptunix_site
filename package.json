@@ -6,11 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "build:watch": "nodemon",
-    "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "preview": "wrangler dev"
   },
   "dependencies": {
-    "next": "16.2.6",
+    "next": "16.5.3",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
@@ -20,10 +20,11 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.2.6",
+    "eslint-config-next": "16.5.3",
     "nodemon": "^3.1.14",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.177.0"
   },
   "nodemonConfig": {
     "watch": [
