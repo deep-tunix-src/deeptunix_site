@@ -21,9 +21,9 @@ export default function Home() {
         </p>
         <a
           className="mt-10 short:mt-5 inline-flex min-h-12 items-center rounded-full bg-[#001845] px-7 font-medium text-white transition-colors hover:bg-[#0353a4] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0466c8]"
-          href="mailto:hello@deeptunix.com"
+          href="mailto:deeptunix@gmail.com"
         >
-          hello@deeptunix.com
+          deeptunix@gmail.com
         </a>
       </main>
       <TuningScale />
